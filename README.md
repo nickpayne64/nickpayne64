@@ -1,16 +1,17 @@
-## Hi there 👋
+### Nick Payne
 
-<!--
-**nickpayne64/nickpayne64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder — [SixtyFour Music & Sound](https://www.sixtyfourmusic.com) · [Lemon Wax](https://www.wearelemonwax.com) · [Trakr](https://trakr.music)
 
-Here are some ideas to get you started:
+I build at the intersection of music rights and AI: rights identification systems,
+licensing infrastructure, and generative music tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work lives in private repos — it involves client catalogue, contract
+data and unreleased repertoire.
+
+**Currently thinking about:** destination-first licensing · rights-data resolution
+at scale · agentic workflows inside rights-holder operations · building on
+generative audio models (Lyria, Stable Audio, ElevenLabs Music) — production
+libraries at scale, score-to-picture, and sound design to moving image with
+vision models in the loop
+
+📍 London · [LinkedIn](https://www.linkedin.com/in/nickdavidpayne)
